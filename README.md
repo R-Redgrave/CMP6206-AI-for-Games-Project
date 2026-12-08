@@ -171,6 +171,7 @@ AI Implementation:
  - Objects tagged NeedsCleaning are recoginised as cleaning targets.
  - Elanor can move towards both targets, clean them and return to her Idle position.
  - Tested.
+ - Timed Navigation.
 
 Problems:
  - Struggled to link Blackboard varibles and correct nodes.
@@ -181,6 +182,7 @@ Next steps:
  - Usinge C# scripting to customise acrtions and conditions.
  - Connect cleaning behavior to the customers so they can leave cups behind when leaving.
  - Work on navigation to move around the furniture instead of walking through the.
+ - Explore reactive navigation after improving sight detection.
 
 
 Sources:
@@ -189,6 +191,16 @@ Sources:
  - Unity Technologies – Creating a Behavior Graph https://docs.unity.cn/Packages/com.unity.behavior@1.0/manual/create-behavior-graph Accessed on 12/11/20026
  - Unity Technologies – Behavior Graph Node Types https://docs.unity.cn/Packages/com.unity.behavior@1.0/manual/node-types Accessed on 12/11/2026
  - Millington, I. (2019). AI for Games, 3rd edition. Section 5.4: Behavior Trees Accessed on 12/11/2026
+ -  Unity Technologies - Time navigation Accessed on 08/12/2026 https://docs.unity.com/en-us/engine/6000.6/script-reference/unityengine/time/time
+ -  Unity Technologise - Custom BT nodes Accessed on 08/12/2026 https://docs.unity.cn/Packages/com.unity.behavior@1.0/manual/create-custom-node.html
+
+
+
+Sight check doodles:
+
+ - ![alt text](image-3.png) - Before sight checks
+ - ![alt text](image-1.png) - Distance checks (currently at)
+ - ![alt text](image-2.png) - Sight detection
 
 
  - *The Method Behind the Madness*
