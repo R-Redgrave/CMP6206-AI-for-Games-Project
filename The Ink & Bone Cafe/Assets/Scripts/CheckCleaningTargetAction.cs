@@ -29,15 +29,15 @@ public partial class CheckCleaningTargetAction : Action
             return Status.Failure;
         }
 
-        vector3 elanor = Self.target.transform.position;
+        Vector3 elanor = Self.Value.transform.position;
         Vector3 mess = MessTarget.Value.transform.position;
 
         mess.y = elanor.y;
 
-        floatr distance = Vector3.Distance(elanor, mess);
+        float distance = Vector3.Distance(elanor, mess);
 
         if (distance <= 5f)
-            return Status.success;
+            return Status.Success;
 
         return Status.Failure;
     }
