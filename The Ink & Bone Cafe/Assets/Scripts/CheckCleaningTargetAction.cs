@@ -36,7 +36,7 @@ public partial class CheckCleaningTargetAction : Action
 
         float distance = Vector3.Distance(elanor, mess);
 
-        if (distance <= 5f)
+        if (distance <= 10f)
             return Status.Success;
 
         return Status.Failure;
