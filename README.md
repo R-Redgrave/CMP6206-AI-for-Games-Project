@@ -203,6 +203,43 @@ Sight check doodles:
  - ![alt text](image-2.png) - Sight detection
 
 
+*Record 005: Elanor and the Art of Avoiding Furniture*
+----------------------------------------
+
+It appears that Elanor has been taking a rather dfiferent approach to housekeeping. Walking through furniture and occasionally climbing onto tables wasn't quite what Reginald had in mind but Unity's NavMesh has now been introduced, allowing Elanor to navigate around furniture whilst continuing with her usual cleaning duties.
+
+Reginald has been informed. Again.
+
+AI Implementation:
+
+- Introduced Unity's NavMesh, which uses the A* pathfinding algorithm.
+- Added a NavMesh Agent to Elanor.
+- Integrated pathfinding with her existing Behaviour Tree.
+- Used NavMesh Modifiers to prevent Elanor from walking onto tables.
+- Tested navigation by introducing an additional obstacle.
+
+Problems encountered:
+
+- Elanor stopped moving due to an unassigned Blackboard variable in the custom cleaning node. This was resolved by correctly linking the Self variable.
+- Some tables were initially recognised as walkable surfaces. These were marked as Not Walkable.
+- Elanor struggled to reach cleaning targets. Adjusting the agent radius from 0.5 to 0.25 and repositioning objects improved accessibility.
+- Moving furniture after baking the NavMesh caused Elanor to walk through it. Rebaking resolved this issue.
+
+Evaluation:
+
+- Elanor can navigate around obstacles rather than moving directly towards her destination.
+- Reducing the agent radius allows her to get closer to cleaning targets, although this means she passes quite close to furniture.
+- The current NavMesh is static and needs to be rebaked when the café layout changes.
+
+Next steps:
+
+- Test all three AI systems within the same environment.
+- Evaluate the reliability of each AI implementation.
+
+ources:
+
+- CMP6206, Lecture 5: Informed Search (2026).
+- Unity Technologies – Inner Workings of the Navigation System. https://docs.unity3d.com/Packages/com.unity.ai.navigation@2.0/manual/NavInnerWorkings.html
  - *The Method Behind the Madness*
 
 *AI selection and Reasoning *
