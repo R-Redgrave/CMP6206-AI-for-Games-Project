@@ -130,7 +130,7 @@ Limitations / Future Improvements:
  - McBrista can plan the actions needed to complete an order, but doesn't calculate which approach is the most efficient.
  - Action costs haven't been implemented, so he can't compare different plans based on time or effort.
  - The planner only runs at the start. If something changes halfway through, McBrista won't adjust his plan.
- - GOAP might be better suited to an NPC with more varied jobs. For McBrista's fairly predictable routine, a Behaviour Tree or FSM could be better suited for extra contol over NPC actions.
+
 
  GOAP might be better suited to an NPC with more varied jobs. For McBrista's fairly predictable routine, a Behaviour Tree or FSM could be simplerMcBrista has finally managed to make and deliver a coffee. Took a few attempts and 29 errors, but we got there.
 
@@ -236,11 +236,49 @@ Next steps:
 - Test all three AI systems within the same environment.
 - Evaluate the reliability of each AI implementation.
 
-ources:
+Sources:
 
 - CMP6206, Lecture 5: Informed Search (2026).
 - Unity Technologies – Inner Workings of the Navigation System. https://docs.unity3d.com/Packages/com.unity.ai.navigation@2.0/manual/NavInnerWorkings.html
+
+*Record 006: Business as Usual*
+----------------------------------------
+The café is finally operational, although some customers still seem to struggle with personal space, but all three AI agents have now been tested together within the café.
+
+Testing results:
+
+- Customer FSM and queue detection – successful.
+- McBrista's GOAP – successful.
+- Elanor's Behaviour Tree and A* pathfinding – successful.
+- Combined AI systems – successful.
+
+Limitations:
+
+- Customers occasionally push through other customers despite detecting the queue.
+- Further work on local obstacle avoidance could improve customer movement.
+
+Evaluation:
+
+I've now tested all three AI agents together, and fortunately, everything seems to be working as intended. There are, however, a few things I'm not entirely happy with. 
+
+Whilst the customer can detect other customers and recognise the queue, they still occasionally push through other customers. This is something I would like to improve if time allows.
+
+I'm still deciding whether GOAP was the best choice for McBrista. His current responsibilities are fairly predictable, so an FSM or Behaviour Tree could probably achieve similar results with less complexity. However, if he had more responsibilities around the café, I could see GOAP being more useful.
+
+I'm happier with the choice of a Behaviour Tree for Elanor. Adding pathfinding caused a few more problems than anticipated, particularly when she stopped cleaning or decided to climb onto the tables.
+
+If I were to start this project again, I would introduce pathfinding much earlier. I hadn't considered how much changing the layout of the café would affect the existing AI behaviour. This would have saved me quite a bit of time troubleshooting and allowed me to focus more on the interactions between the agents.
+
+Video evidence has been recorded.
+
+
  - *The Method Behind the Madness*
 
 *AI selection and Reasoning *
 ----------------------------------------
+
+A Kanban board has been utalised to keep track of the remaining development tasks and assessment requirements. This helped me identify which features have been completed and which areas still required testing, documentation and evaluation.
+
+The screenshot below shows the project's progress as of 24 December 2026.
+
+![alt text](<Screenshot 2026-12-24 150343.png>) - Updated Kaban board
